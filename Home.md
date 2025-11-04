@@ -26,4 +26,4 @@ Play as one of the protagonists as they try and beat the chalenges inside The Ca
 
 Mechanics
 
-[Talents](url)
+[Talents](https://github.com/rodrigo-devora/dice-punk-wiki/wiki/Talents)
