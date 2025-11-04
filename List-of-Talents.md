@@ -1,11 +1,10 @@
 # List of Talents
-This huge list of talents encompasses all the possible modifications to weapons and enemies in Dice Punk.
+This huge list of [Talents](Talents.md) talents encompasses all the possible modifications to weapons and enemies in Dice Punk.
 
 - Damage Absorption Talents\
-    Absorbs Damage from both Physical and Etheral sources, depending on the [Type](Mechanics/DamageType) described in the Talent.\
-    Only one type of Damage can be absorbed by a single Damage Absorption Talent.\
-    - [Gentle Flame]: Fire Resistance
-    - [Tear of a Goddess]\
+Absorbs Damage from both Physical and Etheral sources, depending on the [Type](Mechanics/DamageType) described in the Talent.\
+Only one type of Damage can be absorbed by a single Damage Absorption Talent.\
+
 
 
 | Name  | Description | Lore |
