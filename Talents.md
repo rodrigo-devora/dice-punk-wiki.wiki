@@ -4,7 +4,7 @@ Talents are minor modifications to weapons and equipment that do not alter how t
 
 For example, an active equipment piece like the Mantle of Rage, being of D8 Form, can hold up to three Talents, such as:
 
-[Lucky 7](url)\
+[Lucky 7](List of Talents)\
 [True Man’s World](url)\
 [Tactile](url)
 
